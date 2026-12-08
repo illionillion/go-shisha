@@ -164,7 +164,7 @@ jobs:
         run: pnpm vrt:build
 
       - name: Wait for Storybook
-        run: npx wait-on http://localhost:6006 --timeout 180000
+        run: docker exec vrt-storybook pnpm exec wait-on http://127.0.0.1:6006 --timeout 600000
 
       - name: Run VRT inside container
         run: pnpm vrt:run

@@ -17,7 +17,7 @@
     "fix": "pnpm type-check && pnpm lint:fix && pnpm format",
     "gen:api": "pnpm exec orval --config orval.config.ts",
     "storybook": "storybook dev -p 6006",
-    "storybook:docker": "storybook dev -p 6006 --no-open",
+    "storybook:docker": "storybook dev -p 6006 --no-open --host 0.0.0.0",
     "build-storybook": "storybook build",
     "vrt:build": "docker compose -f compose.vrt.yml up -d --build",
     "vrt:up": "docker compose -f compose.vrt.yml up -d",
