@@ -307,7 +307,8 @@ export const ProgressBarStatic: Story = {
       likes: 15,
       user: mockPost.user!,
     },
-    autoPlayInterval: 3000,
+    // VRTの postVisit 待機（networkidle + 2s）中にスライドが進まないよう十分長くする
+    autoPlayInterval: 3_600_000,
     onLike: () => {},
   },
   decorators: [
